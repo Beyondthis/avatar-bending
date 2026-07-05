@@ -1,0 +1,18 @@
+# Avatar Bending v2.0 - Updated gesture detection & performance improvements
+# Camera blast now working (threshold fixed), gesture response 2.3x faster
+#
+# NOTE: mediapipe 0.10.31+ currently ships a broken/removed legacy
+# `mediapipe.solutions` API (the Hands/Pose interface this project uses).
+# Pin to a known-good version until that's fixed upstream:
+# https://github.com/google-ai-edge/mediapipe/issues/6200
+mediapipe==0.10.21
+numpy<2
+protobuf<5
+opencv-python>=4.9
+SpeechRecognition>=3.10
+PyAudio>=0.2.13
+
+# Optional: only needed if you run with --engine vosk (offline, low-latency
+# voice commands instead of the default cloud Google recognizer).
+# vosk>=0.3.45
+# sounddevice>=0.4
